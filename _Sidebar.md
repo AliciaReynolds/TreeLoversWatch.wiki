@@ -1,0 +1,1 @@
+The goal of the program is to allow users to have a running list of trees that they identify and find.
