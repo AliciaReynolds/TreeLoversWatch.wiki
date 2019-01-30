@@ -1,0 +1,1 @@
+The goal is to allow users to keep track of tree species seen, particularly trees of special interest.
